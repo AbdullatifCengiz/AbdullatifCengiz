@@ -47,7 +47,6 @@ Every building below is one week of my GitHub activity, rebuilt every night. Har
 - `Nov 30` &nbsp;released `v0.1.0` of [UzimeStudio/uzime-brain](https://github.com/UzimeStudio/uzime-brain)
 - `Nov 30` &nbsp;merged [PR #57](https://github.com/UzimeStudio/uzime-brain/pull/57) in [UzimeStudio/uzime-brain](https://github.com/UzimeStudio/uzime-brain)
 - `Nov 04` &nbsp;open-sourced [UzimeStudio/uzime-brain](https://github.com/UzimeStudio/uzime-brain)
-- `Nov 02` &nbsp;starred [microsoft/playwright](https://github.com/microsoft/playwright)
 <!-- activity:end -->
 
 &nbsp;
