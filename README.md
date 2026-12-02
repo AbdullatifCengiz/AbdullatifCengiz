@@ -20,6 +20,17 @@ I'm Latif, a third-year software engineering student at Fırat University in Ela
 
 &nbsp;
 
+### Uzime Studio
+
+I also work under [Uzime Studio](https://github.com/UzimeStudio), an organization for open-source developer tools around AI coding agents.
+
+| | Project | What it does |
+|:--|:--|:--|
+| Python | [Uzime Brain](https://github.com/UzimeStudio/uzime-brain) | Source-backed project memory for Claude Code and Codex. Notes record the files they rest on and say when those files changed, and new work runs through a gated process. Release 0.1.0, early software |
+| Python | [TÜBİTAK 2209-A kit](https://github.com/UzimeStudio/tubitak-2209a-kit) | A Claude Code / Codex working kit for the TÜBİTAK 2209-A application and report (in Turkish) |
+
+&nbsp;
+
 ### Elazığ, one commit at a time
 
 Every building below is one week of my GitHub activity, rebuilt every night. Harput Castle keeps watch on the left.

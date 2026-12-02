@@ -7,7 +7,7 @@
     "I build what sits between a camera, a server and a screen."
   ],
   "chips": ["LARAVEL", "TYPESCRIPT", "C#", "ESP32"],
-  "now": ["plaka-takip", "vito", "gyro-sword"],
+  "now": ["plaka-takip", "vito", "gyro-sword", "uzime-brain"],
   "projects": [
     {
       "title": "Plaka Takip",
