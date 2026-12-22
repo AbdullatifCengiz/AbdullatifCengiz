@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://abdullatifcengiz.com/"><b>abdullatifcengiz.com</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/abdullatif-cengiz/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="https://www.youtube.com/@AbdullatifCengiz"><b>YouTube</b></a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@cengizabdullatif"><b>YouTube</b></a> &nbsp;·&nbsp;
   <a href="mailto:cengizabdullatif@gmail.com"><b>cengizabdullatif@gmail.com</b></a>
 </p>
 
@@ -89,7 +89,7 @@ Kept public on purpose. Everyone starts with a factorial.
 ### Off the keyboard
 
 - R&D coordinator at **FÜBET**, Fırat University's IT & Education Community, where we turn ideas into TÜBİTAK projects
-- I direct short-form videos for student communities and post on [YouTube](https://www.youtube.com/@AbdullatifCengiz)
+- I direct short-form videos for student communities and post on [YouTube](https://www.youtube.com/@cengizabdullatif)
 - Always up for a halısaha match after a long build
 
 &nbsp;
