@@ -1,7 +1,8 @@
 <a href="https://github.com/AbdullatifCengiz"><img src="assets/header.svg" width="100%" alt="Abdüllatif Cengiz — software engineering student at Fırat University. I build what sits between a camera, a server and a screen."></a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abd%C3%BCllatif-cengiz/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://abdullatifcengiz.com/"><b>abdullatifcengiz.com</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/abdullatif-cengiz/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="https://www.youtube.com/@AbdullatifCengiz"><b>YouTube</b></a> &nbsp;·&nbsp;
   <a href="mailto:cengizabdullatif@gmail.com"><b>cengizabdullatif@gmail.com</b></a>
 </p>
