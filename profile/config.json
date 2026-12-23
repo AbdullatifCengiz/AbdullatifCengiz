@@ -12,11 +12,29 @@
     {
       "title": "Plaka Takip",
       "kind": "HARDWARE + WEB",
-      "status": "in development",
+      "status": "working prototype",
       "tone": "amber",
-      "desc": "License-plate recognition on ESP32 cameras. A Laravel + React panel logs every plate and fires an alert the moment an unknown one shows up.",
-      "stack": ["Laravel", "Inertia", "React", "TypeScript", "PostgreSQL", "ESP32"],
-      "url": null
+      "desc": "A FatLat working prototype for paid car parks. The gate unit reads plates on an STM32 board and decides offline; I build the Laravel + React panel.",
+      "stack": ["Laravel", "React", "PostgreSQL", "Python", "STM32", "ESP32"],
+      "url": "https://abdullatifcengiz.com/projeler/plaka-takip/"
+    },
+    {
+      "title": "Yakın",
+      "kind": "MOBILE + SERVER",
+      "status": "in testing",
+      "tone": "teal",
+      "desc": "Live location, arrival alerts, chat and video calls for family and friends. One codebase for Android and iPhone, on a server I run.",
+      "stack": ["React Native", "Expo", "Hono", "LiveKit"],
+      "url": "https://abdullatifcengiz.com/projeler/yakin/"
+    },
+    {
+      "title": "Şarkımoji",
+      "kind": "REAL-TIME GAME",
+      "status": "live",
+      "tone": "amber",
+      "desc": "An emoji song quiz that a room of 100 people plays on their phones. Load-tested with 150 connections, then played at a real event.",
+      "stack": ["Node.js", "Fastify", "Socket.IO", "React"],
+      "url": "https://abdullatifcengiz.com/projeler/sarkimoji/"
     },
     {
       "title": "Vito, reworked",

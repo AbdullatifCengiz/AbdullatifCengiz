@@ -3,21 +3,25 @@
 <p align="center">
   <a href="https://abdullatifcengiz.com/"><b>abdullatifcengiz.com</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/abdullatif-cengiz/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/abdullatifcengiz/"><b>Instagram</b></a> &nbsp;·&nbsp;
   <a href="https://www.youtube.com/@cengizabdullatif"><b>YouTube</b></a> &nbsp;·&nbsp;
   <a href="mailto:cengizabdullatif@gmail.com"><b>cengizabdullatif@gmail.com</b></a>
 </p>
 
-I'm Latif, a third-year software engineering student at Fırat University in Elazığ. Most of my code lives on the web: Laravel backends, TypeScript and React frontends, and the deploy tooling that ships them. The projects I like best are the ones that leave the browser — a camera that reads license plates, a phone that turns into a sword, a server that sets up a site in one click.
+I'm Abdüllatif Cengiz (Latif), a third-year software engineering student at Fırat University in Elazığ and co-founder of [FatLat](https://fatlat.com). Most of my code lives on the web: Laravel backends, TypeScript and React frontends, and the deploy tooling that ships them. The projects I like best are the ones that leave the browser — a camera that reads license plates, a phone that turns into a sword, a server that sets up a site in one click.
 
 &nbsp;
 
 ### What I'm building
 
-<img src="assets/projects/01.svg" width="49%" alt="Plaka Takip — license-plate recognition on ESP32 cameras with a Laravel + React panel">
-<a href="https://github.com/FatLat/vito"><img src="assets/projects/02.svg" width="49%" alt="Vito, reworked — fork of VitoDeploy with a reworked UI and one-click site setup"></a>
+<a href="https://abdullatifcengiz.com/projeler/plaka-takip/"><img src="assets/projects/01.svg" width="49%" alt="Plaka Takip — A FatLat working prototype for paid car parks. The gate unit reads plates on an STM32 board and decides offline; I build the Laravel + React panel."></a>
+<a href="https://abdullatifcengiz.com/projeler/yakin/"><img src="assets/projects/02.svg" width="49%" alt="Yakın — Live location, arrival alerts, chat and video calls for family and friends. One codebase for Android and iPhone, on a server I run."></a>
 
-<img src="assets/projects/03.svg" width="49%" alt="Gyro Sword — a sword duel played by swinging your phone">
-<a href="https://osman-divittar-web.vercel.app"><img src="assets/projects/04.svg" width="49%" alt="Websites for local businesses"></a>
+<a href="https://abdullatifcengiz.com/projeler/sarkimoji/"><img src="assets/projects/03.svg" width="49%" alt="Şarkımoji — An emoji song quiz that a room of 100 people plays on their phones. Load-tested with 150 connections, then played at a real event."></a>
+<a href="https://github.com/FatLat/vito"><img src="assets/projects/04.svg" width="49%" alt="Vito, reworked — My fork of VitoDeploy, the self-hosted server manager. A reworked UI and one-click site setup, so a project goes from repo to live without the busywork."></a>
+
+<img src="assets/projects/05.svg" width="49%" alt="Gyro Sword — A sword duel you fight by swinging your phone. The opponent studies your habits and changes its tactics to beat them.">
+<a href="https://osman-divittar-web.vercel.app"><img src="assets/projects/06.svg" width="49%" alt="Sites for local business — Fast, clean websites for local businesses, now growing into a template system that turns each trade into a one-day build."></a>
 
 &nbsp;
 
@@ -27,7 +31,7 @@ I also work under [Uzime Studio](https://github.com/UzimeStudio), an organizatio
 
 | | Project | What it does |
 |:--|:--|:--|
-| Python | [Uzime Brain](https://github.com/UzimeStudio/uzime-brain) | Source-backed project memory for Claude Code and Codex. Notes record the files they rest on and say when those files changed, and new work runs through a gated process. Release 0.1.0, early software |
+| Python | [Uzime Brain](https://github.com/UzimeStudio/uzime-brain) | Source-backed project memory for Claude Code, Codex, Cursor, OpenCode and Pi. Notes record the files they rest on and say when those files changed. Release 0.2.0 · [about it (in Turkish)](https://abdullatifcengiz.com/projeler/uzime-brain/) |
 | Python | [TÜBİTAK 2209-A kit](https://github.com/UzimeStudio/tubitak-2209a-kit) | A Claude Code / Codex working kit for the TÜBİTAK 2209-A application and report (in Turkish) |
 
 &nbsp;
@@ -88,7 +92,7 @@ Kept public on purpose. Everyone starts with a factorial.
 
 ### Off the keyboard
 
-- R&D coordinator at **FÜBET**, Fırat University's IT & Education Community, where we turn ideas into TÜBİTAK projects
+- Head of R&D coordination at **FÜBET**, Fırat University's IT & Education Community, where we turn ideas into TÜBİTAK projects
 - I direct short-form videos for student communities and post on [YouTube](https://www.youtube.com/@cengizabdullatif)
 - Always up for a halısaha match after a long build
 
